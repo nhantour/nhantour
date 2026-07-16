@@ -12,6 +12,8 @@ real, deployed, and checkable:
 | [sygnliq.com](https://sygnliq.com) | Forensic backtest audits — finds the impossible fills before you fund the strategy |
 | [intelixsystems.com](https://intelixsystems.com) | Sovereign AI advisory — own your stack, own your data |
 | [intelixlab.com](https://intelixlab.com) | The lab: everything I extract from production, MIT and free |
+| [inferenceview.com](https://inferenceview.com) | See inside AI inference — 12-module interactive sandbox |
+| [api.sygnliq.com](https://api.sygnliq.com) | Agent-paid market data + backtest forensics — x402, USDC per call on Base |
 | [smartaiscan.com](https://smartaiscan.com) | AI-readiness scans + digital products |
 | [stoicdash.com](https://stoicdash.com) | Compose your TV — calm dashboards for public screens |
 | [mishwar.us](https://mishwar.us) | The Las Vegas club night where the ticketing engine was born |
